@@ -29,7 +29,7 @@ Route::get('/copies/{copy}', [CopyController::class, 'show'])->name('copies.show
 Route::get('/copies/{copy}/edit', [CopyController::class, 'edit'])->name('copies.edit') ->middleware('auth');
 Route::put('/copies/{copy}', [CopyController::class, 'update'])->name('copies.update') ->middleware('auth');
 
-Route::delete('/copies/destroy/{copy}', [CopyController::class, 'destroy']) ->name('copies.destroy');
+Route::delete('/copies/destroy/{copy}', [CopyController::class, 'destroy']) ->name('copies.delete');
 
 Route::get('/libraries', [LibraryController::class, 'index'])->name('libraries.index');
 Route::get('/libraries/{id}', [LibraryController::class, 'show'])->name('libraries.show');
